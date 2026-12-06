@@ -50,62 +50,62 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 ## Featured Projects
 
 ### [ExecFlow](https://execflow.abhinesh.codes/about)
-> ExecFlow is a code editor in the browser for students. It runs Python (Pyodide) and C/C++ (LLVM in WebAssembly) on your own device. It works offline as an installable web app, turns code into flowcharts, makes encrypted short links and QR codes for sharing, and can sync to a private GitHub repository.
-* **Stack:** TypeScript
+> A browser code editor for students that runs Python, C and C++ programs on their own device, works offline, and draws code as flowcharts.
+* **Stack:** TypeScript, Vite, Pyodide, LLVM/Clang (WebAssembly), CodeMirror, Cloudflare Pages
 * [GitHub Repository](https://github.com/strange-exe/ExecFlow) • [Live Demo](https://execflow.abhinesh.codes/about)
 
 ### [Lumiback](https://lumiback.abhinesh.codes/)
-> Hostel outing log for Graphic Era University: students tap out and back in at the gate with a rotating QR and a GPS check, wardens see who’s out and who’s late, and friends can follow a trip only with the student’s consent. FastAPI, Next.js and an Expo Android app.
-* **Stack:** TypeScript
+> Hostel outing log for Graphic Era University. Students tap out and in at the gate with a rotating QR and GPS check, wardens see who is out or late, and friends follow trips only with consent.
+* **Stack:** TypeScript, Python, FastAPI, Next.js, Expo, PostgreSQL
 * [GitHub Repository](https://github.com/strange-exe/lumiback) • [Live Demo](https://lumiback.abhinesh.codes/)
 
 ### [RamOptimiser](https://ramoptimiser.abhinesh.codes/)
-> 
-* **Stack:** C#
+> A Windows memory cleaner, as a tray app and a command line, that trims process working sets and the file cache, purges standby memory and says what each cleaning area costs.
+* **Stack:** C#, .NET Framework 4.8, WPF, Windows Forms, Inno Setup
 * [GitHub Repository](https://github.com/strange-exe/RamOptimiser) • [Live Demo](https://ramoptimiser.abhinesh.codes/)
 
 ### [Spacehub](https://abhinesh.codes/spacehub/)
-> SpaceHub is a clean, responsive web app that displays NASA’s Astronomy Picture of the Day (APOD) using the official NASA API. It provides daily cosmic images with titles, descriptions, and dates, offering users a simple way to explore space visually.
-* **Stack:** TypeScript
+> A web app that presents NASA's Astronomy Picture of the Day as a numbered plate archive to browse day by day, with NASA Image and Video Library search and favourites saved in the browser.
+* **Stack:** TypeScript, React, Vite, Tailwind CSS, TanStack Query, GitHub Pages
 * [GitHub Repository](https://github.com/strange-exe/spacehub) • [Live Demo](https://abhinesh.codes/spacehub/)
 
 ### [Revlens AI](https://revlens.abhinesh.codes/)
-> **AI-powered review intelligence** platform that transforms guest feedback into decision-ready insights for homestay owners.
+> **Guest review analysis** for homestay owners, with sentiment and theme labels, charts and drafted host replies.
 * **Stack:** Python, FastAPI, JavaScript, PostgreSQL, NLP, Sentiment Analysis
-* **Impact:** Converts raw reviews into operational insight with theme detection and batch-friendly analysis.
+* **Impact:** Labels each guest review by sentiment and theme and charts the totals, so owners can see recurring complaints.
 * [GitHub Repository](https://github.com/strange-exe/revlens-ai) • [Live Demo](https://revlens.abhinesh.codes/)
 
 ### [Epoch](https://epoch.abhinesh.codes/)
-> **High-fidelity countdown builder** and event reveal platform with client-side media exports.
+> **Countdown builder** for birthdays, weddings and launches, with reveal videos and PNG and GIF exports.
 * **Stack:** HTML5, CSS3, Vanilla JavaScript, Canvas Particle System
-* **Impact:** Lightweight, offline-first client-side tool with custom themes and smooth transitions.
+* **Impact:** Runs entirely in the browser, so countdowns, reveal videos and PNG and GIF exports need no server.
 * [GitHub Repository](https://github.com/strange-exe/epoch) • [Live Demo](https://epoch.abhinesh.codes/)
 
 <details>
 <summary>View More Projects</summary>
 
-- **[Welcome](https://github.com/strange-exe/Welcome)**: Handwritten full-screen greeting for Windows 11 at sign-in and unlock, with animated line-drawn emoji.
-- **[Saans](https://github.com/strange-exe/saans)** [Demo](https://saans-delta.vercel.app/)
-- **[MiniGit](https://github.com/strange-exe/MiniGit)**: MiniGit is a console-based C++ project that demonstrates version control through commits, history, checkout, and rollback operations. [Demo](https://abhinesh.codes/MiniGit/)
-- **[Pocket Run](https://github.com/strange-exe/pocket-run)**: Offline-first PWA that runs Python, C and C++ files in the browser. Open, run, and save code on your phone, even with no internet connection. [Demo](https://pocket-run.abhinesh.codes/about/)
-- **[Jashn Event Planner](https://github.com/strange-exe/jashn-event-planner)**: GenAI celebration & event planner for weddings, birthdays and community events. A transparent rule engine builds budgets that add up, dated timelines, vendor checklists and risk flags; a Gemini assistant adds personalised ideas and proposes changes you approve. Next.js, TypeScript, accessible, tested. [Demo](https://jashn.abhinesh.codes/)
-- **[Links Hub](https://github.com/strange-exe/links-hub)**: My personal links page: resume, projects and socials in one place. [Demo](https://links.abhinesh.codes/)
-- **[Bullion Basis](https://github.com/strange-exe/Bullion-Basis)**: MCX gold futures in four lot sizes, normalized to one price per gram (999). Finds a ~50 bps gap between GOLDTEN and GUINEA/PETAL on real Bhavcopy data, and tests whether it survives costs without look-ahead: walk-forward, level signal, contract-calendar rules. [Demo](https://bullion-basis.pages.dev/)
-- **[Doon View](https://github.com/strange-exe/doon-view)**: Figure out whether the issue is ours or the markets' [Demo](https://doon-view.abhinesh.codes/)
-- **[Codesprint](https://github.com/strange-exe/codesprint)**: CodeSprint is a competitive, browser-based coding challenge where speed meets accuracy. Players type real code snippets (Python, JavaScript, C — more coming soon!) under time pressure, while every keystroke is tracked. [Demo](https://abhinesh.codes/codesprint/)
-- **[Setu](https://github.com/strange-exe/setu)**: Multilingual Digital Public Good that turns citizen development requests into a ranked, auditable national investment order. Built for Hack2Skill Build with AI: Code for Communities. [Demo](https://abhinesh.codes/setu/)
-- **[ArenaSync](https://github.com/strange-exe/ArenaSync)**: ArenaSync is a GenAI-enabled Smart Stadium & Operations Hub built for the FIFA World Cup 2026. Featuring an interactive 3D Three.js map layer, real-time telemetry simulators, a voice-enabled multilingual matchday chatbot, and an AI volunteer dispatch command room powered by Gemini (Node.js + Express) [Demo](https://arenasync-pnl8.onrender.com/)
-- **[Lexi AI](https://github.com/strange-exe/lexi-ai)**: A comprehensive, production-grade GenAI solution designed to democratize legal comprehension, bridge information asymmetry, and make legal documents and rights navigable for everyday individuals, tenants, freelancers, and small business owners without replacing professional legal counsel. [Demo](https://lexi-ai.antideploy.com/)
-- **[EcoTrack](https://github.com/strange-exe/ecotracker)**: Local-first, privacy-respecting carbon footprint tracker with gamification, peer comparisons, and analytics. [Demo](https://ecotracker.antideploy.app/)
-- **[Quotes](https://github.com/strange-exe/quotes)** [Demo](https://abhinesh.codes/quotes/)
-- **[Clock](https://github.com/strange-exe/clock)** [Demo](https://abhinesh.codes/clock/)
-- **[Hourglass](https://github.com/strange-exe/hourglass)**: Hour Glass – A sleek, interactive study timer with customizable themes, reminders, focus mode, and live study stats to boost productivity. [Demo](https://abhinesh.codes/hourglass/)
-- **[Taskflow](https://github.com/strange-exe/taskflow)**: CBC Submission
-- **[IME (Maritime Email Intelligence)](https://github.com/strange-exe/IME)**: AI-powered maritime email intelligence. Classifies shipping emails and extracts structured records using local Python NLP.
-- **[Tic](https://github.com/strange-exe/tic)** [Demo](https://tic.abhinesh.codes/)
-- **[Cipher](https://github.com/strange-exe/cipher)**: An Encryption , Decryption tool which Encrypts words by rearranging characters and inserting random noise based on a given key, and reverses the process to decrypt. [Demo](https://abhinesh.codes/cipher/)
-- **[Pass](https://github.com/strange-exe/pass)**: My first project, built using HTML, CSS, and JavaScript. It lets users generate secure, random passwords with customizable parameters and copy them instantly. [Demo](https://abhinesh.codes/pass/)
-- **[Blaze](https://github.com/strange-exe/Blaze)**: Blaze is a versatile Discord bot built to suit my personal requirements, constantly evolving with innovative features as I develop new ideas. [Demo](https://abhinesh.codes/Blaze/)
+- **[Welcome](https://github.com/strange-exe/Welcome)**: A full-screen Windows 11 app that writes a greeting and the user's name by hand at sign-in or unlock, with emoji drawn as animated line art.
+- **[Saans](https://github.com/strange-exe/saans)**: An air quality assistant for families in North Indian cities during winter smog. It turns the day's PM2.5 forecast into a household plan and shows the computed impact of each choice. [Demo](https://saans-delta.vercel.app/)
+- **[MiniGit](https://github.com/strange-exe/MiniGit)**: A terminal version control system, built as a data structures course project, for learning how staging, commits, history, branches, checkout and rollback work. [Demo](https://abhinesh.codes/MiniGit/)
+- **[Pocket Run](https://github.com/strange-exe/pocket-run)**: An offline-first PWA that runs Python, C and C++ files in the browser, so students can open, run and save code on a phone, even without internet after the first visit. [Demo](https://pocket-run.abhinesh.codes/about/)
+- **[Jashn Event Planner](https://github.com/strange-exe/jashn-event-planner)**: An event planner for weddings, birthdays and community events in India. A rule engine builds budgets, timelines and vendor checklists, and a Gemini assistant proposes changes users approve. [Demo](https://jashn.abhinesh.codes/)
+- **[Links Hub](https://github.com/strange-exe/links-hub)**: A personal link page that puts the resume first for recruiters, with a built-in resume viewer, then the featured project from the portfolio and grouped profile links. [Demo](https://links.abhinesh.codes/)
+- **[Bullion Basis](https://github.com/strange-exe/Bullion-Basis)**: A research web app that normalizes MCX's four gold futures to one price per gram, shows GOLDTEN's ~50 bps gap to GUINEA and PETAL, and demos a walk-forward test of whether it survives costs. [Demo](https://bullion-basis.pages.dev/)
+- **[Doon View](https://github.com/strange-exe/doon-view)**: A review analysis site for hotel owners in Uttarakhand's hill towns that compares each hotel with its town, aspect by aspect, to show which complaints are its own and which the whole town shares. [Demo](https://doon-view.abhinesh.codes/)
+- **[Codesprint](https://github.com/strange-exe/codesprint)**: A browser typing game where players race to type real Python, JavaScript and C snippets, scored on speed and accuracy, with results posted to a live leaderboard. [Demo](https://abhinesh.codes/codesprint/)
+- **[Setu](https://github.com/strange-exe/setu)**: A multilingual Digital Public Good that turns citizen development requests into a ranked, auditable national investment order for governments. Built for Hack2Skill Build with AI: Code for Communities. [Demo](https://abhinesh.codes/setu/)
+- **[ArenaSync](https://github.com/strange-exe/ArenaSync)**: A stadium operations hub for the FIFA World Cup 2026. Fans ask a multilingual voice chatbot for directions on a 3D map, while organizers track incidents and dispatch volunteers. [Demo](https://arenasync-pnl8.onrender.com/)
+- **[Lexi AI](https://github.com/strange-exe/lexi-ai)**: A web app built for Hack2Skill Prompt Wars that helps tenants, freelancers and small business owners understand legal documents, flag risky clauses and prepare questions for a lawyer. [Demo](https://lexi-ai.antideploy.com/)
+- **[EcoTrack](https://github.com/strange-exe/ecotracker)**: A carbon footprint tracker that turns a person's transport, diet, home energy and waste habits into kg CO2e per day. It keeps all data on their device and adds points, levels and streaks. [Demo](https://ecotracker.antideploy.app/)
+- **[Quotes](https://github.com/strange-exe/quotes)**: A quotes web page that fetches a quote from the Forismatic API on load and on each New Quote click, and lets visitors save the current quote as a PNG image drawn on a canvas. [Demo](https://abhinesh.codes/quotes/)
+- **[Clock](https://github.com/strange-exe/clock)**: A browser-based digital clock with seven time zone options, a 12- or 24-hour toggle, nine clock colors and a dark mode switch. It saves the color, hour format and time zone in local storage. [Demo](https://abhinesh.codes/clock/)
+- **[Hourglass](https://github.com/strange-exe/hourglass)**: A full-screen study timer for students that runs in the browser, with custom color themes, break reminders, a focus mode, and stats on daily study time and streaks. [Demo](https://abhinesh.codes/hourglass/)
+- **[Taskflow](https://github.com/strange-exe/taskflow)**: Prompt and MCP config files for a Claude Code agent pipeline meant to turn one app prompt into a full-stack codebase via requirements, architecture, build, review and assembly agents.
+- **[IME (Maritime Email Intelligence)](https://github.com/strange-exe/IME)**: A shipping email parser that sorts emails into tonnage, voyage charter, or time charter and extracts structured records from them using local NLP, with no external LLM APIs.
+- **[Tic](https://github.com/strange-exe/tic)**: A browser Tic Tac Toe game with local two-player mode, an unbeatable minimax AI and online matches over shareable PeerJS game codes. It installs as an offline-capable PWA. [Demo](https://tic.abhinesh.codes/)
+- **[Cipher](https://github.com/strange-exe/cipher)**: A browser tool that encrypts text with a key, moving each word's first letter to the end and inserting six key-seeded random characters, then decrypts it with the same key. [Demo](https://abhinesh.codes/cipher/)
+- **[Pass](https://github.com/strange-exe/pass)**: A browser password generator that builds random passwords from chosen character sets and lengths, shows an estimated crack time and copies the result with one click. [Demo](https://abhinesh.codes/pass/)
+- **[Blaze](https://github.com/strange-exe/Blaze)**: A Discord bot built for its author's own servers, with message-based leveling and level roles, custom welcome messages, message purging, and Tic-Tac-Toe with a leaderboard. [Demo](https://abhinesh.codes/Blaze/)
 </details>
 <!-- PROJECTS:END -->
 
