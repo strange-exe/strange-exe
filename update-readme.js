@@ -1,6 +1,6 @@
 const fs = require("fs");
 
-const SOURCE = process.argv[2] || "https://abhinesh.codes/projects.json";
+const SOURCE = process.argv[2] || "https://portfolio.abhinesh.codes/projects.json";
 const README = "README.md";
 const START = "<!-- PROJECTS:START -->";
 const END = "<!-- PROJECTS:END -->";

@@ -26,7 +26,7 @@ jobs:
           git config user.email "work.abhinesh@gmail.com"
           git add README.md
           git diff --cached --quiet && echo "No changes" && exit 0
-          git commit -m "chore: sync projects from abhinesh.codes"
+          git commit -m "chore: sync projects from portfolio.abhinesh.codes"
           # Replay on top of the latest main if it moved while we ran
           for attempt in 1 2 3; do
             git pull --rebase origin main && git push && exit 0

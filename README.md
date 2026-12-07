@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://abhinesh.codes/"><img src="https://img.shields.io/badge/Portfolio-abhinesh.codes-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://abhinesh.codes/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-10B981?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+  <a href="https://portfolio.abhinesh.codes/"><img src="https://img.shields.io/badge/Portfolio-portfolio.abhinesh.codes-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio.abhinesh.codes/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-10B981?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
   <a href="https://linkedin.com/in/abhinesh-exe"><img src="https://img.shields.io/badge/LinkedIn-abhinesh--exe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:work.abhinesh@gmail.com"><img src="https://img.shields.io/badge/Email-work.abhinesh%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/strange-exe"><img src="https://img.shields.io/badge/GitHub-strange--exe-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -64,10 +64,10 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 * **Stack:** C#, .NET Framework 4.8, WPF, Windows Forms, Inno Setup
 * [GitHub Repository](https://github.com/strange-exe/RamOptimiser) • [Live Demo](https://ramoptimiser.abhinesh.codes/)
 
-### [Spacehub](https://abhinesh.codes/spacehub/)
+### [Spacehub](https://portfolio.abhinesh.codes/spacehub/)
 > A web app that presents NASA's Astronomy Picture of the Day as a numbered plate archive to browse day by day, with NASA Image and Video Library search and favourites saved in the browser.
 * **Stack:** TypeScript, React, Vite, Tailwind CSS, TanStack Query, GitHub Pages
-* [GitHub Repository](https://github.com/strange-exe/spacehub) • [Live Demo](https://abhinesh.codes/spacehub/)
+* [GitHub Repository](https://github.com/strange-exe/spacehub) • [Live Demo](https://portfolio.abhinesh.codes/spacehub/)
 
 ### [Revlens AI](https://revlens.abhinesh.codes/)
 > **Guest review analysis** for homestay owners, with sentiment and theme labels, charts and drafted host replies.
@@ -84,28 +84,29 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 <details>
 <summary>View More Projects</summary>
 
+- **[Hub](https://github.com/strange-exe/hub)**: The front door of abhinesh.codes: the address is the menu [Demo](https://abhinesh.codes/)
 - **[Welcome](https://github.com/strange-exe/Welcome)**: A full-screen Windows 11 app that writes a greeting and the user's name by hand at sign-in or unlock, with emoji drawn as animated line art.
 - **[Saans](https://github.com/strange-exe/saans)**: An air quality assistant for families in North Indian cities during winter smog. It turns the day's PM2.5 forecast into a household plan and shows the computed impact of each choice. [Demo](https://saans-delta.vercel.app/)
-- **[MiniGit](https://github.com/strange-exe/MiniGit)**: A terminal version control system, built as a data structures course project, for learning how staging, commits, history, branches, checkout and rollback work. [Demo](https://abhinesh.codes/MiniGit/)
+- **[MiniGit](https://github.com/strange-exe/MiniGit)**: A terminal version control system, built as a data structures course project, for learning how staging, commits, history, branches, checkout and rollback work. [Demo](https://portfolio.abhinesh.codes/MiniGit/)
 - **[Pocket Run](https://github.com/strange-exe/pocket-run)**: An offline-first PWA that runs Python, C and C++ files in the browser, so students can open, run and save code on a phone, even without internet after the first visit. [Demo](https://pocket-run.abhinesh.codes/about/)
 - **[Jashn Event Planner](https://github.com/strange-exe/jashn-event-planner)**: An event planner for weddings, birthdays and community events in India. A rule engine builds budgets, timelines and vendor checklists, and a Gemini assistant proposes changes users approve. [Demo](https://jashn.abhinesh.codes/)
 - **[Links Hub](https://github.com/strange-exe/links-hub)**: A personal link page that puts the resume first for recruiters, with a built-in resume viewer, then the featured project from the portfolio and grouped profile links. [Demo](https://links.abhinesh.codes/)
 - **[Bullion Basis](https://github.com/strange-exe/Bullion-Basis)**: A research web app that normalizes MCX's four gold futures to one price per gram, shows GOLDTEN's ~50 bps gap to GUINEA and PETAL, and demos a walk-forward test of whether it survives costs. [Demo](https://bullion-basis.pages.dev/)
 - **[Doon View](https://github.com/strange-exe/doon-view)**: A review analysis site for hotel owners in Uttarakhand's hill towns that compares each hotel with its town, aspect by aspect, to show which complaints are its own and which the whole town shares. [Demo](https://doon-view.abhinesh.codes/)
-- **[Codesprint](https://github.com/strange-exe/codesprint)**: A browser typing game where players race to type real Python, JavaScript and C snippets, scored on speed and accuracy, with results posted to a live leaderboard. [Demo](https://abhinesh.codes/codesprint/)
-- **[Setu](https://github.com/strange-exe/setu)**: A multilingual Digital Public Good that turns citizen development requests into a ranked, auditable national investment order for governments. Built for Hack2Skill Build with AI: Code for Communities. [Demo](https://abhinesh.codes/setu/)
+- **[Codesprint](https://github.com/strange-exe/codesprint)**: A browser typing game where players race to type real Python, JavaScript and C snippets, scored on speed and accuracy, with results posted to a live leaderboard. [Demo](https://portfolio.abhinesh.codes/codesprint/)
+- **[Setu](https://github.com/strange-exe/setu)**: A multilingual Digital Public Good that turns citizen development requests into a ranked, auditable national investment order for governments. Built for Hack2Skill Build with AI: Code for Communities. [Demo](https://portfolio.abhinesh.codes/setu/)
 - **[ArenaSync](https://github.com/strange-exe/ArenaSync)**: A stadium operations hub for the FIFA World Cup 2026. Fans ask a multilingual voice chatbot for directions on a 3D map, while organizers track incidents and dispatch volunteers. [Demo](https://arenasync-pnl8.onrender.com/)
 - **[Lexi AI](https://github.com/strange-exe/lexi-ai)**: A web app built for Hack2Skill Prompt Wars that helps tenants, freelancers and small business owners understand legal documents, flag risky clauses and prepare questions for a lawyer. [Demo](https://lexi-ai.antideploy.com/)
 - **[EcoTrack](https://github.com/strange-exe/ecotracker)**: A carbon footprint tracker that turns a person's transport, diet, home energy and waste habits into kg CO2e per day. It keeps all data on their device and adds points, levels and streaks. [Demo](https://ecotracker.antideploy.app/)
-- **[Quotes](https://github.com/strange-exe/quotes)**: A quotes web page that fetches a quote from the Forismatic API on load and on each New Quote click, and lets visitors save the current quote as a PNG image drawn on a canvas. [Demo](https://abhinesh.codes/quotes/)
-- **[Clock](https://github.com/strange-exe/clock)**: A browser-based digital clock with seven time zone options, a 12- or 24-hour toggle, nine clock colors and a dark mode switch. It saves the color, hour format and time zone in local storage. [Demo](https://abhinesh.codes/clock/)
-- **[Hourglass](https://github.com/strange-exe/hourglass)**: A full-screen study timer for students that runs in the browser, with custom color themes, break reminders, a focus mode, and stats on daily study time and streaks. [Demo](https://abhinesh.codes/hourglass/)
+- **[Quotes](https://github.com/strange-exe/quotes)**: A quotes web page that fetches a quote from the Forismatic API on load and on each New Quote click, and lets visitors save the current quote as a PNG image drawn on a canvas. [Demo](https://portfolio.abhinesh.codes/quotes/)
+- **[Clock](https://github.com/strange-exe/clock)**: A browser-based digital clock with seven time zone options, a 12- or 24-hour toggle, nine clock colors and a dark mode switch. It saves the color, hour format and time zone in local storage. [Demo](https://portfolio.abhinesh.codes/clock/)
+- **[Hourglass](https://github.com/strange-exe/hourglass)**: A full-screen study timer for students that runs in the browser, with custom color themes, break reminders, a focus mode, and stats on daily study time and streaks. [Demo](https://portfolio.abhinesh.codes/hourglass/)
 - **[Taskflow](https://github.com/strange-exe/taskflow)**: Prompt and MCP config files for a Claude Code agent pipeline meant to turn one app prompt into a full-stack codebase via requirements, architecture, build, review and assembly agents.
 - **[IME (Maritime Email Intelligence)](https://github.com/strange-exe/IME)**: A shipping email parser that sorts emails into tonnage, voyage charter, or time charter and extracts structured records from them using local NLP, with no external LLM APIs.
 - **[Tic](https://github.com/strange-exe/tic)**: A browser Tic Tac Toe game with local two-player mode, an unbeatable minimax AI and online matches over shareable PeerJS game codes. It installs as an offline-capable PWA. [Demo](https://tic.abhinesh.codes/)
-- **[Cipher](https://github.com/strange-exe/cipher)**: A browser tool that encrypts text with a key, moving each word's first letter to the end and inserting six key-seeded random characters, then decrypts it with the same key. [Demo](https://abhinesh.codes/cipher/)
-- **[Pass](https://github.com/strange-exe/pass)**: A browser password generator that builds random passwords from chosen character sets and lengths, shows an estimated crack time and copies the result with one click. [Demo](https://abhinesh.codes/pass/)
-- **[Blaze](https://github.com/strange-exe/Blaze)**: A Discord bot built for its author's own servers, with message-based leveling and level roles, custom welcome messages, message purging, and Tic-Tac-Toe with a leaderboard. [Demo](https://abhinesh.codes/Blaze/)
+- **[Cipher](https://github.com/strange-exe/cipher)**: A browser tool that encrypts text with a key, moving each word's first letter to the end and inserting six key-seeded random characters, then decrypts it with the same key. [Demo](https://portfolio.abhinesh.codes/cipher/)
+- **[Pass](https://github.com/strange-exe/pass)**: A browser password generator that builds random passwords from chosen character sets and lengths, shows an estimated crack time and copies the result with one click. [Demo](https://portfolio.abhinesh.codes/pass/)
+- **[Blaze](https://github.com/strange-exe/Blaze)**: A Discord bot built for its author's own servers, with message-based leveling and level roles, custom welcome messages, message purging, and Tic-Tac-Toe with a leaderboard. [Demo](https://portfolio.abhinesh.codes/Blaze/)
 </details>
 <!-- PROJECTS:END -->
 
@@ -179,6 +180,6 @@ open_to:
   <a href="mailto:work.abhinesh@gmail.com"><img src="https://img.shields.io/badge/Gmail-work.abhinesh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://linkedin.com/in/abhinesh-exe"><img src="https://img.shields.io/badge/LinkedIn-abhinesh--exe-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/strange-exe"><img src="https://img.shields.io/badge/GitHub-strange--exe-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://abhinesh.codes/"><img src="https://img.shields.io/badge/Portfolio-abhinesh.codes-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://portfolio.abhinesh.codes/"><img src="https://img.shields.io/badge/Portfolio-portfolio.abhinesh.codes-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
   <a href="https://discord.com/users/1023977968562876536"><img src="https://img.shields.io/badge/Discord-Sᴛʀᴀɴɢᴇ-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
 </div>
