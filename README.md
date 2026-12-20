@@ -84,6 +84,7 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 <details>
 <summary>View More Projects</summary>
 
+- **[Muleguard](https://github.com/strange-exe/muleguard)**: Explainable cross-bank money-mule network detection on synthetic data: FIFO dwell-time and time-ordered taint features, reason-coded risk scores, ring clustering and baseline evaluation. HACKDAY 2.0, FIN06.
 - **[Hub](https://github.com/strange-exe/hub)**: The front door of abhinesh.codes: the address is the menu [Demo](https://abhinesh.codes/)
 - **[Welcome](https://github.com/strange-exe/Welcome)**: A full-screen Windows 11 app that writes a greeting and the user's name by hand at sign-in or unlock, with emoji drawn as animated line art.
 - **[Saans](https://github.com/strange-exe/saans)**: An air quality assistant for families in North Indian cities during winter smog. It turns the day's PM2.5 forecast into a household plan and shows the computed impact of each choice. [Demo](https://saans-delta.vercel.app/)
