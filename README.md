@@ -81,14 +81,24 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 * **Impact:** Runs entirely in the browser, so countdowns, reveal videos and PNG and GIF exports need no server.
 * [GitHub Repository](https://github.com/strange-exe/epoch) • [Live Demo](https://epoch.abhinesh.codes/)
 
+### [MiniGit](https://portfolio.abhinesh.codes/MiniGit/)
+> A terminal version control system, built as a data structures course project, for learning how staging, commits, history, branches, checkout and rollback work.
+* **Stack:** C++14, GCC, GNU Make, ghc::filesystem
+* [GitHub Repository](https://github.com/strange-exe/MiniGit) • [Live Demo](https://portfolio.abhinesh.codes/MiniGit/)
+
+### [Tic](https://tic.abhinesh.codes/)
+> A browser Tic Tac Toe game with local two-player mode, an unbeatable minimax AI and online matches over shareable PeerJS game codes. It installs as an offline-capable PWA.
+* **Stack:** JavaScript, CSS, PeerJS, Web Audio API, Service Worker
+* [GitHub Repository](https://github.com/strange-exe/tic) • [Live Demo](https://tic.abhinesh.codes/)
+
 <details>
 <summary>View More Projects</summary>
 
+- **[Taskflow](https://github.com/strange-exe/taskflow)**: Prompt and MCP config files for a Claude Code agent pipeline meant to turn one app prompt into a full-stack codebase via requirements, architecture, build, review and assembly agents.
 - **[Muleguard](https://github.com/strange-exe/muleguard)**: Explainable cross-bank money-mule network detection on synthetic data: FIFO dwell-time and time-ordered taint features, reason-coded risk scores, ring clustering and baseline evaluation. HACKDAY 2.0, FIN06.
 - **[Hub](https://github.com/strange-exe/hub)**: The front door of abhinesh.codes: the address is the menu [Demo](https://abhinesh.codes/)
 - **[Welcome](https://github.com/strange-exe/Welcome)**: A full-screen Windows 11 app that writes a greeting and the user's name by hand at sign-in or unlock, with emoji drawn as animated line art.
 - **[Saans](https://github.com/strange-exe/saans)**: An air quality assistant for families in North Indian cities during winter smog. It turns the day's PM2.5 forecast into a household plan and shows the computed impact of each choice. [Demo](https://saans-delta.vercel.app/)
-- **[MiniGit](https://github.com/strange-exe/MiniGit)**: A terminal version control system, built as a data structures course project, for learning how staging, commits, history, branches, checkout and rollback work. [Demo](https://portfolio.abhinesh.codes/MiniGit/)
 - **[Pocket Run](https://github.com/strange-exe/pocket-run)**: An offline-first PWA that runs Python, C and C++ files in the browser, so students can open, run and save code on a phone, even without internet after the first visit. [Demo](https://pocket-run.abhinesh.codes/about/)
 - **[Jashn Event Planner](https://github.com/strange-exe/jashn-event-planner)**: An event planner for weddings, birthdays and community events in India. A rule engine builds budgets, timelines and vendor checklists, and a Gemini assistant proposes changes users approve. [Demo](https://jashn.abhinesh.codes/)
 - **[Links Hub](https://github.com/strange-exe/links-hub)**: A personal link page that puts the resume first for recruiters, with a built-in resume viewer, then the featured project from the portfolio and grouped profile links. [Demo](https://links.abhinesh.codes/)
@@ -102,9 +112,7 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 - **[Quotes](https://github.com/strange-exe/quotes)**: A quotes web page that fetches a quote from the Forismatic API on load and on each New Quote click, and lets visitors save the current quote as a PNG image drawn on a canvas. [Demo](https://portfolio.abhinesh.codes/quotes/)
 - **[Clock](https://github.com/strange-exe/clock)**: A browser-based digital clock with seven time zone options, a 12- or 24-hour toggle, nine clock colors and a dark mode switch. It saves the color, hour format and time zone in local storage. [Demo](https://portfolio.abhinesh.codes/clock/)
 - **[Hourglass](https://github.com/strange-exe/hourglass)**: A full-screen study timer for students that runs in the browser, with custom color themes, break reminders, a focus mode, and stats on daily study time and streaks. [Demo](https://portfolio.abhinesh.codes/hourglass/)
-- **[Taskflow](https://github.com/strange-exe/taskflow)**: Prompt and MCP config files for a Claude Code agent pipeline meant to turn one app prompt into a full-stack codebase via requirements, architecture, build, review and assembly agents.
 - **[IME (Maritime Email Intelligence)](https://github.com/strange-exe/IME)**: A shipping email parser that sorts emails into tonnage, voyage charter, or time charter and extracts structured records from them using local NLP, with no external LLM APIs.
-- **[Tic](https://github.com/strange-exe/tic)**: A browser Tic Tac Toe game with local two-player mode, an unbeatable minimax AI and online matches over shareable PeerJS game codes. It installs as an offline-capable PWA. [Demo](https://tic.abhinesh.codes/)
 - **[Cipher](https://github.com/strange-exe/cipher)**: A browser tool that encrypts text with a key, moving each word's first letter to the end and inserting six key-seeded random characters, then decrypts it with the same key. [Demo](https://portfolio.abhinesh.codes/cipher/)
 - **[Pass](https://github.com/strange-exe/pass)**: A browser password generator that builds random passwords from chosen character sets and lengths, shows an estimated crack time and copies the result with one click. [Demo](https://portfolio.abhinesh.codes/pass/)
 - **[Blaze](https://github.com/strange-exe/Blaze)**: A Discord bot built for its author's own servers, with message-based leveling and level roles, custom welcome messages, message purging, and Tic-Tac-Toe with a leaderboard. [Demo](https://portfolio.abhinesh.codes/Blaze/)
