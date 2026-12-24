@@ -54,10 +54,10 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 * **Stack:** TypeScript, Vite, Pyodide, LLVM/Clang (WebAssembly), CodeMirror, Cloudflare Pages
 * [GitHub Repository](https://github.com/strange-exe/ExecFlow) • [Live Demo](https://execflow.abhinesh.codes/about)
 
-### [Lumiback](https://github.com/strange-exe/lumiback)
+### [Lumiback](https://lumiback.abhinesh.codes/)
 > Hostel outing log for Graphic Era University. Students tap out and in at the gate with a rotating QR and GPS check, wardens see who is out or late, and friends follow trips only with consent.
 * **Stack:** TypeScript, Python, FastAPI, Next.js, Expo, PostgreSQL
-* [GitHub Repository](https://github.com/strange-exe/lumiback)
+* [GitHub Repository](https://github.com/strange-exe/lumiback) • [Live Demo](https://lumiback.abhinesh.codes/)
 
 ### [RamOptimiser](https://ramoptimiser.abhinesh.codes/)
 > A Windows memory cleaner, as a tray app and a command line, that trims process working sets and the file cache, purges standby memory and says what each cleaning area costs.
