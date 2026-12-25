@@ -94,6 +94,7 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 <details>
 <summary>View More Projects</summary>
 
+- **[Execflow Review](https://github.com/strange-exe/execflow-review)**: Code review web app for students: static analysis plus AI explanations for Python, C and C++, with mentor review. TBI-GEU internship project.
 - **[Prepgap](https://github.com/strange-exe/prepgap)**: Find the gap in your interview prep: paste your LeetCode Skills panel, set a goal, and see which topics to fix first, with curated problems and stepwise hints. [Demo](https://prepgap.abhinesh.codes/)
 - **[Taskflow](https://github.com/strange-exe/taskflow)**: Prompt and MCP config files for a Claude Code agent pipeline meant to turn one app prompt into a full-stack codebase via requirements, architecture, build, review and assembly agents.
 - **[Muleguard](https://github.com/strange-exe/muleguard)**: Explainable cross-bank money-mule network detection on synthetic data: FIFO dwell-time and time-ordered taint features, reason-coded risk scores, ring clustering and baseline evaluation. HACKDAY 2.0, FIN06.
