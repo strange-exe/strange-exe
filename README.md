@@ -49,15 +49,20 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 <!-- PROJECTS:START -->
 ## Featured Projects
 
+### [Prepgap](https://prepgap.abhinesh.codes/)
+> Find the gap in your interview prep: paste your LeetCode Skills panel, set a goal, and see which topics to fix first, with curated problems and stepwise hints.
+* **Stack:** Python
+* [GitHub Repository](https://github.com/strange-exe/prepgap) • [Live Demo](https://prepgap.abhinesh.codes/)
+
 ### [ExecFlow](https://execflow.abhinesh.codes/about)
 > A browser code editor for students that runs Python, C and C++ programs on their own device, works offline, and draws code as flowcharts.
 * **Stack:** TypeScript, Vite, Pyodide, LLVM/Clang (WebAssembly), CodeMirror, Cloudflare Pages
 * [GitHub Repository](https://github.com/strange-exe/ExecFlow) • [Live Demo](https://execflow.abhinesh.codes/about)
 
-### [Lumiback](https://github.com/strange-exe/lumiback)
+### [Lumiback](https://lumiback.abhinesh.codes/)
 > Hostel outing log for Graphic Era University. Students tap out and in at the gate with a rotating QR and GPS check, wardens see who is out or late, and friends follow trips only with consent.
 * **Stack:** TypeScript, Python, FastAPI, Next.js, Expo, PostgreSQL
-* [GitHub Repository](https://github.com/strange-exe/lumiback)
+* [GitHub Repository](https://github.com/strange-exe/lumiback) • [Live Demo](https://lumiback.abhinesh.codes/)
 
 ### [RamOptimiser](https://ramoptimiser.abhinesh.codes/)
 > A Windows memory cleaner, as a tray app and a command line, that trims process working sets and the file cache, purges standby memory and says what each cleaning area costs.
@@ -95,7 +100,6 @@ I focus on practical systems: Python, C, REST APIs, automation, data handling, a
 <summary>View More Projects</summary>
 
 - **[Execflow Review](https://github.com/strange-exe/execflow-review)**: Code review web app for students: static analysis plus AI explanations for Python, C and C++, with mentor review. TBI-GEU internship project.
-- **[Prepgap](https://github.com/strange-exe/prepgap)**: Find the gap in your interview prep: paste your LeetCode Skills panel, set a goal, and see which topics to fix first, with curated problems and stepwise hints. [Demo](https://prepgap.abhinesh.codes/)
 - **[Taskflow](https://github.com/strange-exe/taskflow)**: Prompt and MCP config files for a Claude Code agent pipeline meant to turn one app prompt into a full-stack codebase via requirements, architecture, build, review and assembly agents.
 - **[Muleguard](https://github.com/strange-exe/muleguard)**: Explainable cross-bank money-mule network detection on synthetic data: FIFO dwell-time and time-ordered taint features, reason-coded risk scores, ring clustering and baseline evaluation. HACKDAY 2.0, FIN06.
 - **[Hub](https://github.com/strange-exe/hub)**: The front door of abhinesh.codes: the address is the menu [Demo](https://abhinesh.codes/)
